@@ -6,7 +6,7 @@ function EmptyBoxState({onSelectOption}:any) {
     return (
         <div>
             <div className='mt-10 text-center flex flex-col items-center justify-center space-y-4'>
-                <h2 className='text-3xl md:text-4xl font-extrabold leading-tight'>
+                <h2 className='text-2xl md:text-4xl font-extrabold leading-tight'>
                     <span className='text-primary'>Plan smarter.</span> Travel better ✈️
                 </h2>
                 <p className='text-gray-600 max-w-xl text-base md:text-lg'>

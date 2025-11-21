@@ -3,7 +3,7 @@ import React from "react";
 import { Globe2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-function FinalUi({ viewTrip }: any) {
+function FinalUi({ onViewTrip, disable }: any) {
   return (
     <div className="flex flex-col items-center justify-center mt-6 p-6 bg-white rounded-2xl shadow-md">
       <Globe2 className="text-primary text-4xl animate-bounce" />
@@ -14,14 +14,11 @@ function FinalUi({ viewTrip }: any) {
         Gathering best destinations, activities, and travel details for you.
       </p>
 
-      <Button disabled onClick={viewTrip} className="mt-4">
+     <Button disabled={disable} onClick={onViewTrip} className="mt-4">
         View Trip
       </Button>
 
-      {/* Optional animated progress bar */}
-      <div className="w-48 h-2 bg-gray-200 rounded-full mt-4 overflow-hidden">
-        <div className="h-2 bg-primary animate-pulse w-3/4"></div>
-      </div>
+    
     </div>
   );
 }
